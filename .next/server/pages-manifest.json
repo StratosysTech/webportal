@@ -1,0 +1,9 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/contact": "pages/contact.js",
+  "/about": "pages/about.js",
+  "/services/staffing": "pages/services/staffing.js",
+  "/services/custom-development": "pages/services/custom-development.js"
+}

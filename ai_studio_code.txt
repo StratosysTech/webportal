@@ -1,0 +1,17 @@
+/stratosys-web
+├── /components
+│   ├── Navbar.js
+│   └── Footer.js
+├── /pages
+│   ├── /services
+│   │   ├── staffing.js
+│   │   ├── custom-development.js
+│   │   └── cloud-ai.js
+│   ├── _app.js       (Default file)
+│   ├── index.js
+│   ├── about.js
+│   └── contact.js    (New addition)
+├── /styles
+│   └── globals.css
+├── package.json
+└── tailwind.config.js
