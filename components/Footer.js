@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-8">
         <div className="col-span-1 md:col-span-2">
           <h2 className="text-2xl font-bold tracking-tighter text-blue-400 mb-4">
-            STRATOSYS<span className="text-white">TECH</span>
+            Stratosys<span className="text-white"> Technologies</span>
           </h2>
           <p className="text-slate-400 text-sm max-w-sm">
             Empowering businesses through Staffing, Custom Software, and AI Innovation. 
