@@ -26,7 +26,7 @@ export default function Navbar() {
           {/* Desktop Menu */}
           <div className="hidden md:flex space-x-8 items-center">
             <Link href="/" className="hover:text-blue-400 transition-colors">Home</Link>
-            
+            <Link href="/about" className="hover:text-blue-400 transition-colors">About Us</Link>
             {/* Services Dropdown */}
             <div className="relative group">
               <button 
@@ -49,8 +49,6 @@ export default function Navbar() {
                 </Link>
               </div>
             </div>
-
-            <Link href="/about" className="hover:text-blue-400 transition-colors">About Us</Link>
             <Link href="/contact" className="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-md font-medium transition-all">
               Contact Us
             </Link>
