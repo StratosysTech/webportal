@@ -15,14 +15,22 @@ export default function About() {
               Accelerating Innovation for a Digital World.
             </h1>
             <p className="text-lg text-slate-600 mb-6 leading-relaxed">
-              At Stratosys Technologies LLC, we are more than just an IT consultancy. We are strategic partners dedicated to modernizing businesses through cutting-edge technology.
+              At Stratosys Technologies LLC, we are more than just an IT consultancy. We are strategic partners dedicated to modernizing businesses through cutting-edge technology. 
             </p>
             <p className="text-lg text-slate-600 mb-8 leading-relaxed">
               Founded with a vision to bridge the gap between complex business challenges and scalable technology solutions, we specialize in helping organizations leverage the power of Cloud, AI, and Top-Tier Talent.
             </p>
-
+            <p className='text-lg text-slate-600 mb-8 leading-relaxed'>
+              At Stratosys, we’re a passionate team of technologists, designers, and problem-solvers dedicated to building innovative software solutions that empower businesses and transform industries. Founded on the belief that technology should simplify, not complicate, we specialize in delivering agile, scalable, and user-focused products—from custom applications to intelligent automation tools.
+            </p>
+              <p className='text-lg text-slate-600 mb-8 leading-relaxed'>
+              We pride ourselves on our agility, personalized service, and commitment to excellence. We work closely with our clients to understand their unique challenges and craft solutions that deliver measurable impact. Whether you're a startup looking to bring an idea to life or an enterprise seeking digital transformation, we’re here to help you move forward—faster and smarter.
+            </p>
+            <p className='text-lg text-slate-600 mb-8 leading-relaxed'>
+              Let’s build the future, together.  
+            </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              {["Client-Centric Approach", "Innovation First", "Integrity & Transparency", "Agile Methodology"].map((val, i) => (
+              {["Superior Quality", "Client-Centric Approach", "Innovation First", "Integrity & Transparency", "Agile Methodology", "Outcome-Oriented", "Scalable Solutions", "Secure & Compliant", "Human-Centered Design", "Collaborative Partnerships"].map((val, i) => (
                 <div key={i} className="flex items-center gap-3">
                   <CheckCircle className="text-green-500" size={20} />
                   <span className="font-semibold text-slate-800">{val}</span>
